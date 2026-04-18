@@ -1,16 +1,14 @@
-        package com.example.queuingmechanism.controller;
+package com.example.queuingmechanism.controller;
 
 import com.example.queuingmechanism.dto.ApplicationFormRequest;
 import com.example.queuingmechanism.service.ApplicationFormService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/application-forms")
+@CrossOrigin(origins = "http://localhost:5173")
+@RequestMapping("/api/application-form")
 public class ApplicationFormController {
     private final ApplicationFormService applicationFormService;
 

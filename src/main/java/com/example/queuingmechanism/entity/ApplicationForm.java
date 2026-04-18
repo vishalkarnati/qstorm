@@ -7,7 +7,7 @@ import lombok.Data;
 
 @Data
 @Entity
-@Table(name = "application_forms")
+@Table(name = "application_form")
 public class ApplicationForm {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
