@@ -1,4 +1,4 @@
-# 📌 Application Form Queue System
+# 📌 Queuing Mechanism
 
 A Spring Boot backend application that handles high-traffic form submissions using a custom in-memory queue mechanism instead of direct database writes.
 
